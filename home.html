@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart QR Blood Bank system</title>
+    <link rel="stylesheet" href="home.css">
+       
+</head>
+<body>
+    <!-- ===== HEADER AND NAVIGATION ===== -->
+    <header>
+        <nav>
+            <a href="#home" class="logo">Smart QR Blood Bank System </a>
+            <div class="menu-toggle" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <!-- Navigation Links - All menu items visible -->
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#volunteer">Volunteer</a></li>
+                <li><a href="#donors">Donors</a></li>
+                <li><a href="#blood-group">Blood Group</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <a href="#" class="join-btn" onclick="showJoinDialog()">Join as Donor</a>
+        </nav>
+    </header>
+
+    <!-- ===== HERO SECTION ===== -->
+    <section class="hero" id="home">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1>Donate Blood To Save Life</h1>
+                <p>BloodBucket is a responsive blood bank and donor Content Management System (CMS). Agents can register and manage donors easily to save precious lives in our community.</p>
+                <div class="hero-buttons">
+                    <a href="#" class="btn-primary" onclick="showJoinDialog()">Join Now</a>
+                    <a href="#contact" class="btn-secondary">Contact Us</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="donation-illustration">
+                    <div class="illustration-elements">
+                        <div class="blood-bag"></div>
+                        <div class="heart-icon">💝</div>
+                        <div class="droplets">
+                            <div class="droplet"></div>
+                            <div class="droplet"></div>
+                            <div class="droplet"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== STATISTICS SECTION ===== -->
+    <section class="stats">
+        <div class="stats-container">
+            <div class="stat-item">
+                <span class="stat-number">1000+</span>
+                <span class="stat-label">Lives Saved</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number">500+</span>
+                <span class="stat-label">Registered Donors</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number">50+</span>
+                <span class="stat-label">Partner Hospitals</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number">24/7</span>
+                <span class="stat-label">Emergency Service</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ABOUT SECTION ===== -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <h2>About Blood Bucket</h2>
+                <p>Learn more about our mission to save lives through blood donation and community support</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Our Mission</h3>
+                    <p>Blood Bucket is dedicated to creating a sustainable and efficient blood donation network that connects generous donors with those in critical need. We believe every drop of blood donated can save up to three lives, making each donation a powerful act of kindness.</p>
+                    <div class="mission-points">
+                        <div class="point">
+                            <span class="point-icon">🎯</span>
+                            <div>
+                                <h4>Save Lives</h4>
+                                <p>Connect donors with patients in need quickly and efficiently through our advanced matching system</p>
+                            </div>
+                        </div>
+                        <div class="point">
+                            <span class="point-icon">🤝</span>
+                            <div>
+                                <h4>Build Community</h4>
+                                <p>Create a network of caring individuals committed to helping others in times of medical emergency</p>
+                            </div>
+                        </div>
+                        <div class="point">
+                            <span class="point-icon">🏥</span>
+                            <div>
+                                <h4>Support Healthcare</h4>
+                                <p>Partner with hospitals and medical centers to ensure steady blood supply for critical procedures</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== VOLUNTEER SECTION ===== -->
+    <section class="volunteer" id="volunteer">
+        <div class="container">
+            <div class="section-header">
+                <h2>Become a Volunteer</h2>
+                <p>Join our team of dedicated volunteers making a difference in our community every day</p>
+            </div>
+            <div class="volunteer-grid">
+                <div class="volunteer-card">
+                    <div class="card-icon">👥</div>
+                    <h3>Community Outreach</h3>
+                    <p>Help organize blood drives and awareness campaigns in your local community. Engage with people and spread the message of blood donation.</p>
+                    <a href="#" class="card-link" onclick="showVolunteerDialog('Community Outreach')">Learn More</a>
+                </div>
+                <div class="volunteer-card">
+                    <div class="card-icon">📋</div>
+                    <h3>Event Coordination</h3>
+                    <p>Assist in planning and managing blood donation events and campaigns. Help coordinate logistics and ensure smooth operations.</p>
+                    <a href="#" class="card-link" onclick="showVolunteerDialog('Event Coordination')">Learn More</a>
+                </div>
+                <div class="volunteer-card">
+                    <div class="card-icon">💻</div>
+                    <h3>Digital Support</h3>
+                    <p>Help with social media management, website content, and digital outreach to expand our online presence and reach more donors.</p>
+                    <a href="#" class="card-link" onclick="showVolunteerDialog('Digital Support')">Learn More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== DONORS SECTION ===== -->
+    <section class="donors" id="donors">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Hero Donors</h2>
+                <p>Meet some of our regular donors who make the difference in saving lives every day</p>
+            </div>
+            <div class="donors-grid">
+                <div class="donor-card">
+                    <div class="donor-avatar">👨‍⚕️</div>
+                    <h4>Dr. Michael Chen</h4>
+                    <p class="blood-type">Type: O-</p>
+                    <p class="donations">50+ Donations</p>
+                    <span class="donor-badge">Hero Donor</span>
+                </div>
+                <div class="donor-card">
+                    <div class="donor-avatar">👩‍💼</div>
+                    <h4>Sarah Johnson</h4>
+                    <p class="blood-type">Type: A+</p>
+                    <p class="donations">35+ Donations</p>
+                    <span class="donor-badge">Champion</span>
+                </div>
+                <div class="donor-card">
+                    <div class="donor-avatar">👨‍🏫</div>
+                    <h4>Robert Davis</h4>
+                    <p class="blood-type">Type: B+</p>
+                    <p class="donations">42+ Donations</p>
+                    <span class="donor-badge">Hero Donor</span>
+                </div>
+            </div>
+            <div class="donor-cta">
+                <p>Want to join our hero donors?</p>
+                <a href="#" class="btn-primary" onclick="showJoinDialog()">Register as Donor</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== BLOOD GROUPS SECTION ===== -->
+    <section class="blood-groups" id="blood-group">
+        <div class="container">
+            <div class="section-header">
+                <h2>Blood Group Information</h2>
+                <p>Understanding blood types and compatibility for safe transfusions</p>
+            </div>
+            <div class="blood-grid">
+                <div class="blood-card urgent">
+                    <div class="blood-type">O-</div>
+                    <div class="compatibility">Universal Donor</div>
+                    <div class="urgency-level">Critical Need</div>
+                    <div class="percentage">6.6% of population</div>
+                </div>
+                <div class="blood-card high">
+                    <div class="blood-type">A-</div>
+                    <div class="compatibility">Can donate to A+, A-, AB+, AB-</div>
+                    <div class="urgency-level">High Need</div>
+                    <div class="percentage">6.3% of population</div>
+                </div>
+                <div class="blood-card medium">
+                    <div class="blood-type">B-</div>
+                    <div class="compatibility">Can donate to B+, B-, AB+, AB-</div>
+                    <div class="urgency-level">Medium Need</div>
+                    <div class="percentage">1.5% of population</div>
+                </div>
+                <div class="blood-card low">
+                    <div class="blood-type">AB+</div>
+                    <div class="compatibility">Universal Recipient</div>
+                    <div class="urgency-level">Regular Need</div>
+                    <div class="percentage">3.4% of population</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONTACT SECTION ===== -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Contact Us</h2>
+                <p>Get in touch with our team for any inquiries or emergency blood requests</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">📍</div>
+                        <div>
+                            <h4>Our Location</h4>
+                            <p>123 Healthcare Avenue<br>Medical District, City 12345</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">📞</div>
+                        <div>
+                            <h4>Emergency Hotline</h4>
+                            <p>+1 (555) 123-BLOOD<br>Available 24/7</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">✉️</div>
+                        <div>
+                            <h4>Email Us</h4>
+                            <p>info@bloodbucket.org<br>emergency@bloodbucket.org</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form onsubmit="submitContactForm(event)">
+                        <div class="form-row">
+                            <input type="text" placeholder="Your Name" required>
+                            <input type="email" placeholder="Your Email" required>
+                        </div>
+                        <input type="text" placeholder="Subject" required>
+                        <textarea placeholder="Your Message" rows="5" required></textarea>
+                        <button type="submit" class="btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Blood Bucket</h4>
+                    <p>Saving lives through the power of blood donation. Every drop counts, every donation matters. Join us in making a difference in our community.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#volunteer">Volunteer</a></li>
+                        <li><a href="#donors">Donors</a></li>
+                        <li><a href="#blood-group">Blood Groups</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Emergency</h4>
+                    <p>Need blood urgently?</p>
+                    <a href="tel:+15551234567" class="emergency-number">+1 (555) 123-BLOOD</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Blood Bucket. All rights reserved. Saving lives together.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===== FLOATING REQUEST BUTTON ===== -->
+    <button class="request-btn" onclick="showRequestDialog()" title="Request Blood">🩸</button>
+
+    <script src="home.js"></script>
+</body>
+</html>
